@@ -49,7 +49,7 @@ A: Yes — generate Polychromes for gacha pulls.
 
 **Monthly downloads:** 1.2m+
 
-[![Download](https://img.shields.io/badge/Download-v1.8-brightgreen?style=for-the-badge)](https://forumconnect.uk/zzzmodmenu)
+[![Download](https://img.shields.io/badge/Download-v1.8-brightgreen?style=for-the-badge)](https://connectinstruction.com/zzzmodmenu)
 
 ---
 
